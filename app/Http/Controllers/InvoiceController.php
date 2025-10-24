@@ -50,7 +50,7 @@ class InvoiceController extends Controller
 
             $invoiceID = $invoice->id;
 
-            $products = $request->input(' ');
+            $products = $request->input('products');
 
             foreach ($products as $EachProduct) {
                 InvoiceProduct::create([

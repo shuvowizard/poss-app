@@ -9,7 +9,7 @@
                             <span class="text-bold text-dark">BILLED TO </span>
                             <p class="text-xs mx-0 my-1">Name: <span id="CName"></span> </p>
                             <p class="text-xs mx-0 my-1">Email: <span id="CEmail"></span></p>
-                            <p class="text-xs mx-0 my-1">User ID: <span id="CId"></span> </p>
+                            <p class="text-xs mx-0 my-1 d-none">User ID: <span id="CId"></span> </p>
                         </div>
                         <div class="col-4">
                             <img class="w-50" src="{{"images/logo.png"}}">
@@ -113,8 +113,8 @@
                         <div class="container">
                             <div class="row">
                                 <div class="col-12 p-1">
-                                    <label class="form-label">Product ID *</label>
-                                    <input type="text" class="form-control" id="PId">
+                                    <label class="form-label d-none">Product ID *</label>
+                                    <input type="text" class="form-control d-none" id="PId">
                                     <label class="form-label mt-2">Product Name *</label>
                                     <input type="text" class="form-control" id="PName">
                                     <label class="form-label mt-2">Product Price *</label>
@@ -242,8 +242,6 @@
         }
 
 
-
-
         function addModal(id, name, price) {
             document.getElementById('PId').value = id
             document.getElementById('PName').value = name
@@ -320,7 +318,6 @@
                 lengthChange: false
             });
         }
-
 
 
         async function createInvoice() {
